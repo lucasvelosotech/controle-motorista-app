@@ -1,0 +1,24 @@
+# Arquivos de cache e compilados do Python
+__pycache__/
+*.pyc
+
+# Arquivos de banco de dados SQLite
+# Nunca envie os dados do usuário para um repositório público!
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Pastas de empacotamento geradas pelo PyInstaller
+dist/
+build/
+
+# Arquivos de especificação do PyInstaller
+*.spec
+
+# Arquivos de configuração do VSCode (opcional, mas boa prática)
+.vscode/
+
+# Arquivos de ambiente virtual do Python (se você usar no futuro)
+venv/
+.venv/
